@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: sans-serif;
+}
+
+main {
+  width: 100%;
+  min-height: 100%;
+}
+main #form {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+main #form h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+main #form form {
+  width: 50%;
+  max-width: 400px;
+  min-width: 300px;
+  padding: 1.5rem;
+  background-color: rgba(211, 211, 211, 0.2470588235);
+  border-radius: 0.5rem;
+}
+main #form form .inp-grp {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+main #form form .inp-grp input,
+main #form form .inp-grp textarea {
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+}
+main #form form .inp-grp textarea {
+  resize: none;
+  font-family: inherit;
+}
+main #form form button {
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  color: white;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 0.3rem;
+}
+main #cards {
+  width: 100%;
+  margin: auto;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+main #cards .no-cards {
+  width: 80%;
+  min-width: 300px;
+  height: 200px;
+  background-color: rgba(211, 211, 211, 0.2470588235);
+  border-radius: 0.5rem;
+  display: grid;
+  place-items: center;
+}
+main #cards .card {
+  flex-shrink: 0;
+  width: 33%;
+  max-width: 400px;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  background-color: rgba(211, 211, 211, 0.2470588235);
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+main #cards .card img {
+  width: 6rem;
+  aspect-ratio: 1/1;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+  outline: 1px solid white;
+  outline-offset: 4px;
+  margin-bottom: 1rem;
+}
+main #cards .card h4 {
+  font-size: 1.5rem;
+}
+main #cards .card button {
+  background-color: red;
+  color: white;
+  border-radius: 0.2rem;
+  padding: 0.5rem;
+  font-weight: 600;
+}/*# sourceMappingURL=style.css.map */
